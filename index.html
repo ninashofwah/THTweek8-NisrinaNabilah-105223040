@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THT Week 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Nisrina Nabilah Shofwah</h1>
+        <nav>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="profile" class="card">
+        <img src="foto.png" alt="Foto Profil">
+        <h2>Profile</h2>
+        <p>Halo! Saya Nisrina Nabilah Shofwah bisa dipanggil Nina, lahir tanggal 18 Januari 2005. Saat ini saya adalah mahasiswa Universitas Pertamina jurusan Ilmu Komputer. Saya ingin mengasah kemampuan dan berpikir kritis untuk menghadapi tantangan dunia teknologi yang terus berkembang.</p>
+    </section>
+
+    <section id="experience" class="card">
+        <h2>Experience</h2>
+        <div class="experience">
+            <h3>HTML Website Festival</h3>
+            <p>Web sederhana yang menampilkan informasi dan promosi acara festival musik untuk penjualan tiket festival dan memudahkan pengunjung mendapatkan informasi lengkap tentang acara.
+        </div>
+        <div class="experience">
+            <h3>SRS Sistem Donasi Bencana</h3>
+            <p>Dokumen berisi spesifikasi kebutuhan perangkat lunak untuk platform yang mengelola donasi saat terjadi bencana secara transparan dan real-time.
+        </div>
+        <div class="experience">
+            <h3>Working Instruction CPE Installation</h3>
+            <p>Dokumen instruksi kerja yang berisi langkah-langkah teknis instalasi perangkat CPE (Customer Premises Equipment) tipe Robustel R2110-4L.
+        </div>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>My Contact</h2>
+        <p>Email: <a href="mailto:nisrinanabilahh@gmail.com">nisrinanabilahh@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/nisrina-nabilah-shofwah-2465892a2/" target="_blank">linkedin.com/in/nisrina-nabilah-shofwah</a></p>
+        <p>GitHub: <a href="https://github.com/ninashofwah" target="_blank">github.com/ninashofwah</a></p>
+    
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" class="input-field">
+            <p class="error-message" id="errorName"></p>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" class="input-field">
+            <p class="error-message" id="errorEmail"></p>
+
+            <label for="message">Pesan:</label>
+            <textarea id="message" class="input-field"></textarea>
+            <p class="error-message" id="errorMessage"></p>
+
+            <p id="successMessage" style="color:green; font-weight:bold;"></p>
+            <button type="submit" id="button">Kirim</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+    <footer>
+        <p>&copy; 2025 Nisrina Nabilah Shofwah. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
